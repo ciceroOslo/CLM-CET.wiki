@@ -2,7 +2,7 @@ Welcome to the CLM-CET wiki!
 
 Here you will find
 
-Dates and plans for upcoming meetings. 
+Dates and plans for 
 
 Slides from past meetings. 
 
