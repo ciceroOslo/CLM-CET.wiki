@@ -1,3 +1,5 @@
+2.30 CET Fridays 
+
 March 17th: kickoff. Heidrun Mathes. 
 
 April 14th:
