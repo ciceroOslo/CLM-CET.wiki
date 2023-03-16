@@ -1,10 +1,10 @@
-March: kickoff. Heidrun Mathes. 
+March 17th: kickoff. Heidrun Mathes. 
 
-April:
+April 14th:
 
-May:
+May 12th:
 
-June:
+June 16th:
 
 July:
 
