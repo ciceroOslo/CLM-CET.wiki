@@ -9,7 +9,7 @@
 
 #### April 14th: 
 Agenda.
-1. [International Land Model Forum](https://hydro-jules.org/international-land-modeling-forum-ilmf)
+1. [International Land Model Forum](https://hydro-jules.org/international-land-modeling-forum-ilmf) mailing list and [survey](- https://ceh-online-surveys.onlinesurveys.ac.uk/ilmf-areas-of-interest-and-specialism-copy)
 
 #### May 12th:
 
