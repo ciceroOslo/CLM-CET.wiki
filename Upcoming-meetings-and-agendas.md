@@ -1,7 +1,7 @@
 #### 14.30 CET Fridays 
 
 
-#### April 14th: 
+#### April 14th: [Teams Meeting Link](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NTA4YWFhM2MtOGMxYy00YTg2LThmYjMtZTE4OWNhNWU2MTRi%40thread.v2/0?context=%7b%22Tid%22%3a%2287ea3ab6-0d34-424e-a0c4-cda82a2494bc%22%2c%22Oid%22%3a%22afb9c249-f650-4060-bc1a-ad5df586c63f%22%7d)
 Agenda.
 * [International Land Model Forum](https://hydro-jules.org/international-land-modeling-forum-ilmf) mailing list and [survey](https://ceh-online-surveys.onlinesurveys.ac.uk/ilmf-areas-of-interest-and-specialism-copy).
 
