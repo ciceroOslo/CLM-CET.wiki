@@ -9,9 +9,9 @@
 
 #### April 14th: 
 Agenda.
-1. [International Land Model Forum](https://hydro-jules.org/international-land-modeling-forum-ilmf) mailing list and [survey](https://ceh-online-surveys.onlinesurveys.ac.uk/ilmf-areas-of-interest-and-specialism-copy).
+* [International Land Model Forum](https://hydro-jules.org/international-land-modeling-forum-ilmf) mailing list and [survey](https://ceh-online-surveys.onlinesurveys.ac.uk/ilmf-areas-of-interest-and-specialism-copy).
 
-2. Jonathan Buzan. Implementing the Wet Bulb Globe Temperature heat stress index into the vegetated components of CLM5. 
+* Jonathan Buzan. Implementing the Wet Bulb Globe Temperature heat stress index into the vegetated components of CLM5. 
 
 #### May 12th:
 
