@@ -15,7 +15,7 @@ Agenda.
 
 #### June 16th:
 
-#### July:
+#### July (probably will skip) 
 
 #### August:
 
