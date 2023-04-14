@@ -7,7 +7,7 @@ Agenda.
 
 * [ EEBIOMASS seminars. ](https://eebiomass.org/events/) incl. forest demography model workshop on May 25th. 
 
-* [ Slido poll on topics for knowledge sharing]  https://app.sli.do/event/kaxxfXoTci3v9XKy9gtaoC
+* [ Slido poll on topics for CLM-related knowledge sharing](https://app.sli.do/event/kaxxfXoTci3v9XKy9gtaoC)
 
 * Jonathan Buzan. University of Bern. Implementing the Wet Bulb Globe Temperature heat stress index into the vegetated components of CLM5. 
 
