@@ -9,7 +9,7 @@ Agenda.
 
 * [ Slido poll on topics for CLM-related knowledge sharing](https://app.sli.do/event/kaxxfXoTci3v9XKy9gtaoC)
 
-* Jonathan Buzan. University of Bern. Implementing the Wet Bulb Globe Temperature heat stress index into the vegetated components of CLM5. 
+* [Jonathan Buzan. University of Bern.](https://twitter.com/JonathanRBuzan) Implementing the Wet Bulb Globe Temperature heat stress index into the vegetated components of CLM5. 
 
 #### May 12th:
 
