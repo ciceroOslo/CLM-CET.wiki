@@ -12,7 +12,7 @@ Also.
 Land DA workshop: 
 https://aimesproject.org/lda_workshop_2023/
 
-Highlights from the CESM workshop. 
+Updates slides [here](https://docs.google.com/presentation/d/1GhAhCuDlmCzSyPJ9ryE_PPLfTEvTGqUT_ee_bnaNb5Y/edit?usp=sharing)
 
 #### July (probably will skip) 
 
